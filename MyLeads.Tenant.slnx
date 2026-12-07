@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MyLeads.Tenant.Api/MyLeads.Tenant.Api.csproj" />
+  <Project Path="MyLeads.Tenant.Application/MyLeads.Tenant.Application.csproj" />
+  <Project Path="MyLeads.Tenant.Domain/MyLeads.Tenant.Domain.csproj" />
+  <Project Path="MyLeads.Tenant.Infrastructure/MyLeads.Tenant.Infrastructure.csproj" />
+</Solution>
